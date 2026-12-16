@@ -258,3 +258,42 @@ GitHub: https://github.com/Hemanjali163
 ---
 
 NexaMind AI — Making enterprise knowledge accessible through intelligent AI.
+---
+
+## 📸 Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. User Registration
+![Registration Page](screenshots/registration.png)
+
+### 3. AI Knowledge Assistant
+![AI Assistant](screenshots/ai_assistant.png)
+
+### 4. Conversational Memory
+![Conversation Memory](screenshots/conversation_memory.png)
+
+### 5. Document Summarization Agent
+![Summary Agent](screenshots/summary_agent.png)
+
+### 6. Document Comparison Agent
+![Comparison Agent](screenshots/comparison_agent.png)
+
+### 7. Admin Dashboard
+![Admin Dashboard](screenshots/admin_dashboard.png)
+
+### 8. Document Upload
+![Document Upload](screenshots/document_upload.png)
+
+### 9. FastAPI Swagger Documentation
+![API Documentation](screenshots/api_docs.png)
+
+### 10. Automated Testing and Code Coverage
+![Test Coverage](screenshots/test_coverage.png)
+
+**Testing Results:**
+- 18 automated tests passed
+- 70% backend code coverage
+
+---
