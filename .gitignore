@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database and documents
+vector_db/
+data/documents/
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
+
+# User database
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+# Testing and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
